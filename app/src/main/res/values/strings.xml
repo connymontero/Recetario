@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Recetario</string>
+
+    <!-- Compartidos -->
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_clave">Contraseña</string>
+    <string name="desc_logo">Logo de Recetario</string>
+
+    <!-- Login -->
+    <string name="chk_recordarme">Recordarme</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="link_ir_registro">¿No tienes cuenta? Regístrate</string>
+
+    <!-- Registro -->
+    <string name="titulo_registro">Crear cuenta</string>
+    <string name="subtitulo_registro">Guarda y comparte tus recetas favoritas</string>
+    <string name="hint_nombre">Nombre de usuario</string>
+    <string name="hint_repetir_clave">Repetir contraseña</string>
+    <string name="pregunta_nivel">¿Cuál es tu nivel en la cocina?</string>
+    <string name="rb_principiante">Principiante</string>
+    <string name="rb_intermedio">Intermedio</string>
+    <string name="rb_experto">Experto</string>
+    <string name="chk_terminos">Acepto los términos y condiciones</string>
+    <string name="btn_crear_cuenta">Crear cuenta</string>
+    <string name="link_ir_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Lista -->
+    <string name="titulo_lista">Mis Recetas</string>
+    <string name="desc_btn_ia">Sugerir receta con IA</string>
+    <string name="desc_btn_agregar">Agregar receta</string>
+    <string name="desc_btn_salir">Cerrar sesión</string>
+    <string name="desc_icono_receta">Ícono de receta</string>
+    <string name="btn_ver">Ver</string>
+    <string name="receta1_titulo">Pastel de choclo</string>
+    <string name="receta1_info">90 min · Plato de fondo</string>
+    <string name="receta2_titulo">Charquicán</string>
+    <string name="receta2_info">45 min · Plato de fondo</string>
+    <string name="receta3_titulo">Sopaipillas</string>
+    <string name="receta3_info">40 min · Entrada</string>
+    <string name="receta4_titulo">Leche asada</string>
+    <string name="receta4_info">60 min · Postre</string>
+
+    <!-- Agregar -->
+    <string name="titulo_agregar">Nueva receta</string>
+    <string name="hint_nombre_receta">Nombre de la receta</string>
+    <string name="lbl_categoria">Categoría</string>
+    <string name="lbl_dificultad">Dificultad</string>
+    <string name="hint_tiempo">Tiempo (min)</string>
+    <string name="hint_porciones">Porciones</string>
+    <string name="lbl_ingredientes">Ingredientes</string>
+    <string name="hint_ingredientes">Ej: 1 kg de choclo, 500 g de carne molida…</string>
+    <string name="lbl_preparacion">Preparación</string>
+    <string name="hint_preparacion">Describe los pasos de la preparación</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_guardar_receta">Guardar receta</string>
+
+    <!-- Detalle -->
+    <string name="desc_img_receta">Imagen de la receta</string>
+    <string name="detalle_categoria">Categoría: Plato de fondo</string>
+    <string name="detalle_tiempo">90 minutos · 6 porciones</string>
+    <string name="detalle_dificultad">Dificultad: Intermedia</string>
+    <string name="detalle_ingredientes">• 1 kg de choclo\n• 500 g de carne molida\n• 2 cebollas\n• 3 huevos duros\n• 12 aceitunas\n• 1 pechuga de pollo\n• Hojas de albahaca\n• 2 cucharadas de azúcar</string>
+    <string name="detalle_preparacion">1. Sofreír la cebolla con la carne molida para hacer el pino.\n2. Moler el choclo con la albahaca y cocinarlo hasta que espese.\n3. En una fuente, poner el pino, el pollo, los huevos y las aceitunas.\n4. Cubrir con la pasta de choclo, espolvorear azúcar y hornear 30 minutos.</string>
+    <string name="sw_favorita">Marcar como favorita</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_eliminar">Eliminar</string>
+
+    <!-- IA -->
+    <string name="titulo_ia">Receta con IA</string>
+    <string name="desc_btn_volver">Volver</string>
+    <string name="lbl_ingredientes_ia">¿Qué ingredientes tienes?</string>
+    <string name="hint_ingredientes_ia">Ej: papas, zapallo, carne y cebolla</string>
+    <string name="lbl_tipo_comida">Tipo de comida</string>
+    <string name="btn_sugerir">Sugerir receta</string>
+    <string name="lbl_receta_sugerida">Receta sugerida</string>
+    <string name="respuesta_ia_ejemplo">Charquicán (4 porciones · 45 min)\n\nIngredientes:\n• 4 papas\n• 300 g de zapallo\n• 300 g de carne\n• 1 cebolla\n• 1 taza de choclo y arvejas\n\nPreparación:\n1. Picar la carne y la cebolla en cubos pequeños y dorarlas en una olla.\n2. Agregar las papas y el zapallo en trozos, cubrir con agua y cocinar 20 minutos.\n3. Incorporar el choclo y las arvejas, y cocinar 5 minutos más.\n4. Moler todo dejando algunos trozos y servir con un huevo frito encima.</string>
+</resources>

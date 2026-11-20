@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.Recetario" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorOnPrimary">@color/sobre_primario</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorSurface">@color/fondo</item>
+        <item name="colorSurfaceContainer">@color/fondo_tarjeta</item>
+        <item name="android:textColorHint">@color/texto_hint</item>
+    </style>
+
+    <style name="Theme.Recetario" parent="Base.Theme.Recetario" />
+
+    <!-- Estilo propio: títulos de pantalla -->
+    <style name="TituloPantalla">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+</resources>

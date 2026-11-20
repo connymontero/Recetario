@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agregar -->
+    <string-array name="categorias">
+        <item>Entrada</item>
+        <item>Plato de fondo</item>
+        <item>Postre</item>
+        <item>Bebestible</item>
+    </string-array>
+
+    <string-array name="dificultades">
+        <item>Fácil</item>
+        <item>Intermedia</item>
+        <item>Difícil</item>
+    </string-array>
+
+    <!-- IA -->
+    <string-array name="tipos_comida">
+        <item>Almuerzo</item>
+        <item>Once</item>
+        <item>Cena</item>
+        <item>Postre</item>
+    </string-array>
+</resources>

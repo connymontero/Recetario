@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#FFB5462B</color>
+    <color name="sobre_primario">#FFFFFFFF</color>
+    <color name="fondo">#FFFFFBF8</color>
+    <color name="fondo_tarjeta">#FFF6E7E1</color>
+    <color name="texto_hint">#FF6E625E</color>
+</resources>

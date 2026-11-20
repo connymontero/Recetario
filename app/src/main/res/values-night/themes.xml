@@ -1,0 +1,10 @@
+<resources>
+    <style name="Base.Theme.Recetario" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorOnPrimary">@color/sobre_primario</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorSurface">@color/fondo</item>
+        <item name="colorSurfaceContainer">@color/fondo_tarjeta</item>
+        <item name="android:textColorHint">@color/texto_hint</item>
+    </style>
+</resources>

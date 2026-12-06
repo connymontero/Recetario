@@ -14,6 +14,8 @@
     <string name="chk_recordarme">Recordarme</string>
     <string name="btn_ingresar">Ingresar</string>
     <string name="link_ir_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="toast_bienvenida">¡Bienvenido/a, %1$s!</string>
+    <string name="toast_login_incorrecto">Correo o contraseña incorrectos</string>
 
     <!-- Registro -->
     <string name="titulo_registro">Crear cuenta</string>

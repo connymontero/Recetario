@@ -5,15 +5,18 @@ import android.os.Bundle
 import android.util.Patterns
 import android.view.View
 import android.widget.EditText
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.firebase.auth.FirebaseAuth
 
 class MainActivity : AppCompatActivity() {
 
     lateinit var edtCorreo: EditText
     lateinit var edtClave: EditText
+    lateinit var auth: FirebaseAuth
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -27,6 +30,7 @@ class MainActivity : AppCompatActivity() {
 
         edtCorreo = findViewById(R.id.edtCorreo)
         edtClave = findViewById(R.id.edtClave)
+        auth = FirebaseAuth.getInstance()
     }
 
     fun ingresar(view: View) {
@@ -49,9 +53,17 @@ class MainActivity : AppCompatActivity() {
             return
         }
 
-        val intent = Intent(this, ListaActivity::class.java)
-        startActivity(intent)
-        finish()
+        auth.signInWithEmailAndPassword(correo, clave)
+            .addOnCompleteListener { tarea ->
+                if (tarea.isSuccessful) {
+                    Toast.makeText(this, getString(R.string.toast_bienvenida, correo), Toast.LENGTH_SHORT).show()
+                    val intent = Intent(this, ListaActivity::class.java)
+                    startActivity(intent)
+                    finish()
+                } else {
+                    Toast.makeText(this, getString(R.string.toast_login_incorrecto), Toast.LENGTH_LONG).show()
+                }
+            }
     }
 
     fun irRegistro(view: View) {

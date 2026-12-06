@@ -25,6 +25,7 @@
 
         <ImageButton
             android:id="@+id/btnIA"
+            android:onClick="abrirIA"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:background="@android:color/transparent"
@@ -33,6 +34,7 @@
 
         <ImageButton
             android:id="@+id/btnAgregar"
+            android:onClick="abrirAgregar"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:background="@android:color/transparent"
@@ -41,6 +43,7 @@
 
         <ImageButton
             android:id="@+id/btnSalir"
+            android:onClick="cerrarSesion"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:background="@android:color/transparent"

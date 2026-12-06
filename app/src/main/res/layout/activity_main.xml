@@ -79,6 +79,7 @@
 
     <Button
         android:id="@+id/btnIngresar"
+        android:onClick="ingresar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="32dp"
@@ -93,6 +94,7 @@
     <!-- Link a registro -->
     <TextView
         android:id="@+id/txtIrRegistro"
+        android:onClick="irRegistro"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"

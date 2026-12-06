@@ -115,6 +115,7 @@
 
         <Button
             android:id="@+id/btnCrearCuenta"
+            android:onClick="crearCuenta"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
@@ -123,6 +124,7 @@
         <!-- Link a login -->
         <TextView
             android:id="@+id/txtIrLogin"
+            android:onClick="irLogin"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"

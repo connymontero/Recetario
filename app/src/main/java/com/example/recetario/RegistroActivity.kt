@@ -12,6 +12,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.FirebaseAuthUserCollisionException
 
 class RegistroActivity : AppCompatActivity() {
 
@@ -21,6 +23,7 @@ class RegistroActivity : AppCompatActivity() {
     lateinit var edtRepetirClave: EditText
     lateinit var rgNivel: RadioGroup
     lateinit var chkTerminos: CheckBox
+    lateinit var auth: FirebaseAuth
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -38,6 +41,7 @@ class RegistroActivity : AppCompatActivity() {
         edtRepetirClave = findViewById(R.id.edtRepetirClaveRegistro)
         rgNivel = findViewById(R.id.rgNivelCocina)
         chkTerminos = findViewById(R.id.chkTerminosRegistro)
+        auth = FirebaseAuth.getInstance()
     }
 
     fun crearCuenta(view: View) {
@@ -79,8 +83,19 @@ class RegistroActivity : AppCompatActivity() {
         val rbElegido = findViewById<RadioButton>(rgNivel.checkedRadioButtonId)
         val nivel = rbElegido.text.toString()
 
-        Toast.makeText(this, getString(R.string.toast_cuenta_creada, nombre, nivel), Toast.LENGTH_LONG).show()
-        finish()
+        auth.createUserWithEmailAndPassword(correo, clave)
+            .addOnCompleteListener { tarea ->
+                if (tarea.isSuccessful) {
+                    auth.signOut()
+                    Toast.makeText(this, getString(R.string.toast_cuenta_creada, nombre, nivel), Toast.LENGTH_LONG).show()
+                    finish()
+                } else if (tarea.exception is FirebaseAuthUserCollisionException) {
+                    edtCorreo.error = getString(R.string.error_correo_existente)
+                    edtCorreo.requestFocus()
+                } else {
+                    Toast.makeText(this, getString(R.string.toast_error_registro, tarea.exception?.message), Toast.LENGTH_LONG).show()
+                }
+            }
     }
 
     fun irLogin(view: View) {

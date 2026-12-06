@@ -30,6 +30,8 @@
     <string name="error_nombre_vacio">Ingresa tu nombre de usuario</string>
     <string name="error_claves_distintas">Las contraseñas no coinciden</string>
     <string name="toast_aceptar_terminos">Debes aceptar los términos y condiciones</string>
+    <string name="error_correo_existente">Este correo ya tiene una cuenta</string>
+    <string name="toast_error_registro">No se pudo crear la cuenta: %1$s</string>
     <string name="toast_cuenta_creada">Cuenta creada para %1$s (nivel %2$s)</string>
 
     <!-- Lista -->

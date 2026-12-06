@@ -1,12 +1,18 @@
 package com.example.recetario
 
 import android.os.Bundle
+import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class DetalleActivity : AppCompatActivity() {
+
+    lateinit var txtTitulo: TextView
+    lateinit var txtCategoria: TextView
+    lateinit var txtTiempo: TextView
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -16,5 +22,17 @@ class DetalleActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        txtTitulo = findViewById(R.id.txtTituloDetalle)
+        txtCategoria = findViewById(R.id.txtCategoriaDetalle)
+        txtTiempo = findViewById(R.id.txtTiempoDetalle)
+
+        val nombre = intent.getStringExtra("nombre")
+        val categoria = intent.getStringExtra("categoria")
+        val minutos = intent.getIntExtra("minutos", 0)
+
+        txtTitulo.text = nombre
+        txtCategoria.text = getString(R.string.detalle_categoria_fmt, categoria)
+        txtTiempo.text = getString(R.string.detalle_tiempo_fmt, minutos)
     }
 }

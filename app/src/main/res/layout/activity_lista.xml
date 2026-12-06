@@ -104,6 +104,7 @@
 
                 <Button
                     android:id="@+id/btnVer1"
+                    android:onClick="verDetalle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/btn_ver" />
@@ -150,6 +151,7 @@
 
                 <Button
                     android:id="@+id/btnVer2"
+                    android:onClick="verDetalle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/btn_ver" />
@@ -196,6 +198,7 @@
 
                 <Button
                     android:id="@+id/btnVer3"
+                    android:onClick="verDetalle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/btn_ver" />
@@ -242,6 +245,7 @@
 
                 <Button
                     android:id="@+id/btnVer4"
+                    android:onClick="verDetalle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/btn_ver" />

@@ -70,6 +70,8 @@
     <string name="detalle_dificultad">Dificultad: Intermedia</string>
     <string name="detalle_ingredientes">• 1 kg de choclo\n• 500 g de carne molida\n• 2 cebollas\n• 3 huevos duros\n• 12 aceitunas\n• 1 pechuga de pollo\n• Hojas de albahaca\n• 2 cucharadas de azúcar</string>
     <string name="detalle_preparacion">1. Sofreír la cebolla con la carne molida para hacer el pino.\n2. Moler el choclo con la albahaca y cocinarlo hasta que espese.\n3. En una fuente, poner el pino, el pollo, los huevos y las aceitunas.\n4. Cubrir con la pasta de choclo, espolvorear azúcar y hornear 30 minutos.</string>
+    <string name="detalle_categoria_fmt">Categoría: %1$s</string>
+    <string name="detalle_tiempo_fmt">%1$d minutos</string>
     <string name="sw_favorita">Marcar como favorita</string>
     <string name="btn_editar">Editar</string>
     <string name="btn_eliminar">Eliminar</string>

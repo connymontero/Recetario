@@ -3,6 +3,9 @@
 
     <!-- Compartidos -->
     <string name="error_campo_vacio">Este campo es obligatorio</string>
+    <string name="error_correo_vacio">Ingresa tu correo</string>
+    <string name="error_correo_invalido">Ingresa un correo válido</string>
+    <string name="error_clave_corta">La contraseña debe tener al menos 6 caracteres</string>
     <string name="hint_correo">Correo electrónico</string>
     <string name="hint_clave">Contraseña</string>
     <string name="desc_logo">Logo de Recetario</string>

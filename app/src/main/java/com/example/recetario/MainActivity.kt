@@ -2,6 +2,7 @@ package com.example.recetario
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Patterns
 import android.view.View
 import android.widget.EditText
 import androidx.activity.enableEdgeToEdge
@@ -31,6 +32,22 @@ class MainActivity : AppCompatActivity() {
     fun ingresar(view: View) {
         val correo = edtCorreo.text.toString().trim()
         val clave = edtClave.text.toString()
+
+        if (correo.isEmpty()) {
+            edtCorreo.error = getString(R.string.error_correo_vacio)
+            edtCorreo.requestFocus()
+            return
+        }
+        if (!Patterns.EMAIL_ADDRESS.matcher(correo).matches()) {
+            edtCorreo.error = getString(R.string.error_correo_invalido)
+            edtCorreo.requestFocus()
+            return
+        }
+        if (clave.length < 6) {
+            edtClave.error = getString(R.string.error_clave_corta)
+            edtClave.requestFocus()
+            return
+        }
 
         val intent = Intent(this, ListaActivity::class.java)
         startActivity(intent)

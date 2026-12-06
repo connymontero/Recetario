@@ -39,6 +39,10 @@
     <string name="desc_btn_salir">Cerrar sesión</string>
     <string name="desc_icono_receta">Ícono de receta</string>
     <string name="btn_ver">Ver</string>
+    <string name="btn_preparada">+1</string>
+    <string name="desc_btn_preparada">Sumar una vez preparada</string>
+    <string name="fila_info_fmt">%1$d min · %2$s</string>
+    <string name="fila_veces_fmt">Preparada %1$d veces</string>
     <string name="receta1_titulo">Pastel de choclo</string>
     <string name="receta1_info">90 min · Plato de fondo</string>
     <string name="receta2_titulo">Charquicán</string>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383468184573",
+    "project_id": "recetario-68ccb",
+    "storage_bucket": "recetario-68ccb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383468184573:android:948f145c0962de56212f94",
+        "android_client_info": {
+          "package_name": "com.example.recetario"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBbMngnqRuys3mm8c7zTr11UR20yCqUD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

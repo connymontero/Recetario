@@ -77,6 +77,8 @@
     <string name="sw_favorita">Marcar como favorita</string>
     <string name="btn_editar">Editar</string>
     <string name="btn_eliminar">Eliminar</string>
+    <string name="toast_editar">Edición disponible próximamente</string>
+    <string name="toast_receta_eliminada">Receta eliminada</string>
 
     <!-- IA -->
     <string name="titulo_ia">Receta con IA</string>

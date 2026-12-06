@@ -126,6 +126,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
                 android:layout_weight="1"
+                android:onClick="editarReceta"
                 android:text="@string/btn_editar" />
 
             <Button
@@ -135,6 +136,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
+                android:onClick="eliminarReceta"
                 android:text="@string/btn_eliminar" />
         </LinearLayout>
     </LinearLayout>

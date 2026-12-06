@@ -1,7 +1,9 @@
 package com.example.recetario
 
 import android.os.Bundle
+import android.view.View
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -50,5 +52,14 @@ class DetalleActivity : AppCompatActivity() {
         txtVeces.text = getString(R.string.fila_veces_fmt, vecesPreparada)
         txtIngredientes.text = ingredientes
         txtPreparacion.text = preparacion
+    }
+
+    fun editarReceta(view: View) {
+        Toast.makeText(this, getString(R.string.toast_editar), Toast.LENGTH_SHORT).show()
+    }
+
+    fun eliminarReceta(view: View) {
+        Toast.makeText(this, getString(R.string.toast_receta_eliminada), Toast.LENGTH_SHORT).show()
+        finish()
     }
 }

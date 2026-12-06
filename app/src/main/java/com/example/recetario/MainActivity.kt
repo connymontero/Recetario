@@ -20,6 +20,15 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        auth = FirebaseAuth.getInstance()
+        if (auth.currentUser != null) {
+            val intent = Intent(this, ListaActivity::class.java)
+            startActivity(intent)
+            finish()
+            return
+        }
+
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
@@ -30,7 +39,6 @@ class MainActivity : AppCompatActivity() {
 
         edtCorreo = findViewById(R.id.edtCorreo)
         edtClave = findViewById(R.id.edtClave)
-        auth = FirebaseAuth.getInstance()
     }
 
     fun ingresar(view: View) {

@@ -46,7 +46,7 @@
             android:layout_height="wrap_content"
             android:textColor="?attr/colorPrimary"
             android:textSize="14sp"
-            tools:text="Preparada 3 veces" />
+            tools:text="Veces preparada: 3" />
     </LinearLayout>
 
     <Button

@@ -26,7 +26,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="@string/receta1_titulo"
+            tools:text="@string/receta1_titulo"
             android:textSize="26sp"
             android:textStyle="bold" />
 
@@ -35,22 +35,32 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="@string/detalle_categoria"
+            tools:text="@string/detalle_categoria"
             android:textSize="16sp" />
 
         <TextView
             android:id="@+id/txtTiempoDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/detalle_tiempo"
+            tools:text="@string/detalle_tiempo"
             android:textSize="16sp" />
 
         <TextView
             android:id="@+id/txtDificultadDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/detalle_dificultad"
+            tools:text="@string/detalle_dificultad"
             android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtVecesDetalle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="Veces preparada: 3" />
 
         <!-- Ingredientes -->
         <TextView
@@ -69,7 +79,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:lineSpacingExtra="4dp"
-            android:text="@string/detalle_ingredientes"
+            tools:text="@string/detalle_ingredientes"
             android:textSize="16sp" />
 
         <!-- Preparación -->
@@ -89,7 +99,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:lineSpacingExtra="4dp"
-            android:text="@string/detalle_preparacion"
+            tools:text="@string/detalle_preparacion"
             android:textSize="16sp" />
 
         <!-- Acciones -->

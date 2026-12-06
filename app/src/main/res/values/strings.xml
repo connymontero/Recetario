@@ -38,19 +38,12 @@
     <string name="desc_btn_agregar">Agregar receta</string>
     <string name="desc_btn_salir">Cerrar sesión</string>
     <string name="desc_icono_receta">Ícono de receta</string>
-    <string name="btn_ver">Ver</string>
     <string name="btn_preparada">+1</string>
     <string name="desc_btn_preparada">Sumar una vez preparada</string>
     <string name="fila_info_fmt">%1$d min · %2$s</string>
-    <string name="fila_veces_fmt">Preparada %1$d veces</string>
+    <string name="fila_veces_fmt">Veces preparada: %1$d</string>
     <string name="receta1_titulo">Pastel de choclo</string>
     <string name="receta1_info">90 min · Plato de fondo</string>
-    <string name="receta2_titulo">Charquicán</string>
-    <string name="receta2_info">45 min · Plato de fondo</string>
-    <string name="receta3_titulo">Sopaipillas</string>
-    <string name="receta3_info">40 min · Entrada</string>
-    <string name="receta4_titulo">Leche asada</string>
-    <string name="receta4_info">60 min · Postre</string>
 
     <!-- Agregar -->
     <string name="titulo_agregar">Nueva receta</string>
@@ -76,6 +69,7 @@
     <string name="detalle_preparacion">1. Sofreír la cebolla con la carne molida para hacer el pino.\n2. Moler el choclo con la albahaca y cocinarlo hasta que espese.\n3. En una fuente, poner el pino, el pollo, los huevos y las aceitunas.\n4. Cubrir con la pasta de choclo, espolvorear azúcar y hornear 30 minutos.</string>
     <string name="detalle_categoria_fmt">Categoría: %1$s</string>
     <string name="detalle_tiempo_fmt">%1$d minutos</string>
+    <string name="detalle_dificultad_fmt">Dificultad: %1$s</string>
     <string name="sw_favorita">Marcar como favorita</string>
     <string name="btn_editar">Editar</string>
     <string name="btn_eliminar">Eliminar</string>

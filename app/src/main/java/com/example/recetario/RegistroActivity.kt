@@ -1,13 +1,26 @@
 package com.example.recetario
 
 import android.os.Bundle
+import android.view.View
+import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.RadioButton
+import android.widget.RadioGroup
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import android.view.View
 
 class RegistroActivity : AppCompatActivity() {
+
+    lateinit var edtNombre: EditText
+    lateinit var edtCorreo: EditText
+    lateinit var edtClave: EditText
+    lateinit var edtRepetirClave: EditText
+    lateinit var rgNivel: RadioGroup
+    lateinit var chkTerminos: CheckBox
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -17,9 +30,25 @@ class RegistroActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        edtNombre = findViewById(R.id.edtNombreRegistro)
+        edtCorreo = findViewById(R.id.edtCorreoRegistro)
+        edtClave = findViewById(R.id.edtClaveRegistro)
+        edtRepetirClave = findViewById(R.id.edtRepetirClaveRegistro)
+        rgNivel = findViewById(R.id.rgNivelCocina)
+        chkTerminos = findViewById(R.id.chkTerminosRegistro)
     }
 
     fun crearCuenta(view: View) {
+        val nombre = edtNombre.text.toString().trim()
+        val correo = edtCorreo.text.toString().trim()
+        val clave = edtClave.text.toString()
+        val repetirClave = edtRepetirClave.text.toString()
+
+        val rbElegido = findViewById<RadioButton>(rgNivel.checkedRadioButtonId)
+        val nivel = rbElegido.text.toString()
+
+        Toast.makeText(this, getString(R.string.toast_cuenta_creada, nombre, nivel), Toast.LENGTH_LONG).show()
         finish()
     }
 

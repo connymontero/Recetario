@@ -176,6 +176,7 @@
 
             <Button
                 android:id="@+id/btnGuardarReceta"
+                android:onClick="guardarReceta"
                 style="@style/Widget.Material3.Button"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"

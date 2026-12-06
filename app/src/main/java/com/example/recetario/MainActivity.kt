@@ -2,13 +2,18 @@ package com.example.recetario
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
+import android.widget.EditText
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import android.view.View
 
 class MainActivity : AppCompatActivity() {
+
+    lateinit var edtCorreo: EditText
+    lateinit var edtClave: EditText
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -18,9 +23,15 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        edtCorreo = findViewById(R.id.edtCorreo)
+        edtClave = findViewById(R.id.edtClave)
     }
 
     fun ingresar(view: View) {
+        val correo = edtCorreo.text.toString().trim()
+        val clave = edtClave.text.toString()
+
         val intent = Intent(this, ListaActivity::class.java)
         startActivity(intent)
         finish()

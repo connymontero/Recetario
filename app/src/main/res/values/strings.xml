@@ -2,6 +2,7 @@
     <string name="app_name">Recetario</string>
 
     <!-- Compartidos -->
+    <string name="error_campo_vacio">Este campo es obligatorio</string>
     <string name="hint_correo">Correo electrónico</string>
     <string name="hint_clave">Contraseña</string>
     <string name="desc_logo">Logo de Recetario</string>
@@ -23,6 +24,7 @@
     <string name="chk_terminos">Acepto los términos y condiciones</string>
     <string name="btn_crear_cuenta">Crear cuenta</string>
     <string name="link_ir_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="toast_cuenta_creada">Cuenta creada para %1$s (nivel %2$s)</string>
 
     <!-- Lista -->
     <string name="titulo_lista">Mis Recetas</string>
@@ -53,6 +55,7 @@
     <string name="hint_preparacion">Describe los pasos de la preparación</string>
     <string name="btn_cancelar">Cancelar</string>
     <string name="btn_guardar_receta">Guardar receta</string>
+    <string name="toast_receta_guardada">Receta \"%1$s\" guardada en %2$s</string>
 
     <!-- Detalle -->
     <string name="desc_img_receta">Imagen de la receta</string>
@@ -73,5 +76,7 @@
     <string name="lbl_tipo_comida">Tipo de comida</string>
     <string name="btn_sugerir">Sugerir receta</string>
     <string name="lbl_receta_sugerida">Receta sugerida</string>
+    <string name="hint_respuesta_ia">Aquí aparecerá la receta sugerida</string>
+    <string name="respuesta_ia_titulo">Sugerencia para %1$s con: %2$s</string>
     <string name="respuesta_ia_ejemplo">Charquicán (4 porciones · 45 min)\n\nIngredientes:\n• 4 papas\n• 300 g de zapallo\n• 300 g de carne\n• 1 cebolla\n• 1 taza de choclo y arvejas\n\nPreparación:\n1. Picar la carne y la cebolla en cubos pequeños y dorarlas en una olla.\n2. Agregar las papas y el zapallo en trozos, cubrir con agua y cocinar 20 minutos.\n3. Incorporar el choclo y las arvejas, y cocinar 5 minutos más.\n4. Moler todo dejando algunos trozos y servir con un huevo frito encima.</string>
 </resources>

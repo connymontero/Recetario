@@ -8,6 +8,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 class DetalleActivity : AppCompatActivity() {
 
@@ -59,7 +61,19 @@ class DetalleActivity : AppCompatActivity() {
     }
 
     fun eliminarReceta(view: View) {
-        Toast.makeText(this, getString(R.string.toast_receta_eliminada), Toast.LENGTH_SHORT).show()
-        finish()
+        val id = intent.getStringExtra("id")!!
+        val uid = FirebaseAuth.getInstance().currentUser!!.uid
+        val db = FirebaseFirestore.getInstance()
+        db.collection("usuarios").document(uid).collection("recetas")
+            .document(id)
+            .delete()
+            .addOnCompleteListener(this) { tarea ->
+                if (tarea.isSuccessful) {
+                    Toast.makeText(this, getString(R.string.toast_receta_eliminada), Toast.LENGTH_SHORT).show()
+                    finish()
+                } else {
+                    Toast.makeText(this, getString(R.string.toast_error_eliminar, tarea.exception?.message), Toast.LENGTH_LONG).show()
+                }
+            }
     }
 }

@@ -7,6 +7,8 @@ import android.view.ViewGroup
 import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 class RecetaAdapter(private val recetas: List<Receta>) :
     RecyclerView.Adapter<RecetaAdapter.RecetaViewHolder>() {
@@ -34,6 +36,12 @@ class RecetaAdapter(private val recetas: List<Receta>) :
         holder.btnPreparada.setOnClickListener {
             receta.vecesPreparada = receta.vecesPreparada + 1
             holder.txtVeces.text = contexto.getString(R.string.fila_veces_fmt, receta.vecesPreparada)
+
+            val uid = FirebaseAuth.getInstance().currentUser!!.uid
+            val db = FirebaseFirestore.getInstance()
+            db.collection("usuarios").document(uid).collection("recetas")
+                .document(receta.id)
+                .update("vecesPreparada", receta.vecesPreparada)
         }
 
         holder.itemView.setOnClickListener {

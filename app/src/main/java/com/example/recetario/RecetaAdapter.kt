@@ -38,6 +38,7 @@ class RecetaAdapter(private val recetas: List<Receta>) :
 
         holder.itemView.setOnClickListener {
             val intent = Intent(contexto, DetalleActivity::class.java)
+            intent.putExtra("id", receta.id)
             intent.putExtra("nombre", receta.nombre)
             intent.putExtra("categoria", receta.categoria)
             intent.putExtra("dificultad", receta.dificultad)

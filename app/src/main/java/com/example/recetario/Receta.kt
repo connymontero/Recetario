@@ -1,6 +1,7 @@
 package com.example.recetario
 
 data class Receta(
+    val id: String,
     val nombre: String,
     val categoria: String,
     val dificultad: String,

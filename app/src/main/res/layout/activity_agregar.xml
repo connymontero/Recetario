@@ -84,36 +84,16 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Tiempo y porciones -->
-        <LinearLayout
+        <!-- Tiempo -->
+        <EditText
+            android:id="@+id/edtTiempo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:baselineAligned="false"
-            android:orientation="horizontal">
-
-            <EditText
-                android:id="@+id/edtTiempo"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="8dp"
-                android:layout_weight="1"
-                android:hint="@string/hint_tiempo"
-                android:importantForAutofill="no"
-                android:inputType="number"
-                android:minHeight="48dp" />
-
-            <EditText
-                android:id="@+id/edtPorciones"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_weight="1"
-                android:hint="@string/hint_porciones"
-                android:importantForAutofill="no"
-                android:inputType="number"
-                android:minHeight="48dp" />
-        </LinearLayout>
+            android:hint="@string/hint_tiempo"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:minHeight="48dp" />
 
         <!-- Ingredientes -->
         <TextView

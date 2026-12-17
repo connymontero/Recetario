@@ -55,14 +55,15 @@
     <string name="lbl_categoria">Categoría</string>
     <string name="lbl_dificultad">Dificultad</string>
     <string name="hint_tiempo">Tiempo (min)</string>
-    <string name="hint_porciones">Porciones</string>
     <string name="lbl_ingredientes">Ingredientes</string>
     <string name="hint_ingredientes">Ej: 1 kg de choclo, 500 g de carne molida…</string>
     <string name="lbl_preparacion">Preparación</string>
     <string name="hint_preparacion">Describe los pasos de la preparación</string>
     <string name="btn_cancelar">Cancelar</string>
     <string name="btn_guardar_receta">Guardar receta</string>
-    <string name="toast_receta_guardada">Receta \"%1$s\" guardada en %2$s</string>
+    <string name="toast_receta_guardada">Receta \"%1$s\" guardada</string>
+    <string name="error_numero_invalido">Escribe un número válido de minutos</string>
+    <string name="toast_error_guardar">No se pudo guardar: %1$s</string>
 
     <!-- Detalle -->
     <string name="desc_img_receta">Imagen de la receta</string>

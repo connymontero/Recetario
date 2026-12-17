@@ -94,4 +94,13 @@
     <string name="hint_respuesta_ia">Aquí aparecerá la receta sugerida</string>
     <string name="respuesta_ia_titulo">Sugerencia para %1$s con: %2$s</string>
     <string name="respuesta_ia_ejemplo">Charquicán (4 porciones · 45 min)\n\nIngredientes:\n• 4 papas\n• 300 g de zapallo\n• 300 g de carne\n• 1 cebolla\n• 1 taza de choclo y arvejas\n\nPreparación:\n1. Picar la carne y la cebolla en cubos pequeños y dorarlas en una olla.\n2. Agregar las papas y el zapallo en trozos, cubrir con agua y cocinar 20 minutos.\n3. Incorporar el choclo y las arvejas, y cocinar 5 minutos más.\n4. Moler todo dejando algunos trozos y servir con un huevo frito encima.</string>
+    <string name="ia_pedido_fmt">Tengo estos ingredientes: %1$s. Quiero algo para: %2$s.</string>
+    <string name="ia_leyendo">Leyendo tus recetas guardadas…</string>
+    <string name="ia_pensando">Gemini está pensando qué puedes cocinar…</string>
+    <string name="ia_sin_recetas">Aún no tienes recetas guardadas. Agrega algunas desde la lista antes de consultar a la IA.</string>
+    <string name="ia_error">No se pudo obtener la sugerencia: %1$s</string>
+
+    <!-- Gemini -->
+    <string name="ia_modelo" translatable="false">gemini-3.5-flash-lite</string>
+    <string name="ia_instruccion">Eres un asistente de cocina. La persona escribe lo siguiente: %1$s\n\nEstas son sus recetas guardadas, una por línea:\n%2$s\nResponde a la pregunta ¿qué cocino con lo que tengo?, eligiendo SOLO entre las recetas de esa lista. Recomienda de 1 a 3 recetas, nombrando cada una tal como aparece en la lista, y para cada una explica en una o dos frases por qué calza con sus ingredientes y qué ingredientes le faltarían. Si ninguna receta calza, dilo con amabilidad y sugiere la más cercana de la lista. No inventes recetas que no estén en la lista. Responde en español, con lenguaje respetuoso, sin saludo y sin asteriscos ni otro formato Markdown.</string>
 </resources>

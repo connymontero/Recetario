@@ -108,7 +108,8 @@
                 android:layout_height="wrap_content"
                 android:lineSpacingExtra="4dp"
                 android:hint="@string/hint_respuesta_ia"
-                android:textSize="16sp" />
+                android:textSize="16sp"
+                tools:text="@string/respuesta_ia_ejemplo" />
         </ScrollView>
     </LinearLayout>
 </LinearLayout>
